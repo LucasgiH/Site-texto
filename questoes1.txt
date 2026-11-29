@@ -1,6 +1,20 @@
 <inicio>
+13. O artigo 143 do ECA estabelece que é vedada a divulgação de atos judiciais, policiais e administrativos que digam respeito:
+A) a crianças e adolescentes a respeito de atos de qualquer natureza.
+B) a crianças e adolescentes a que se atribua autoria de ato infracional. (resposta correta) (grupo: assistencia social) (assunto: direitos de criancas e adolescentes/acerto)
+C) a adolescentes a que se atribua problemas educacionais e comportamentais.
+D) apenas e tão somente, a adolescentes menores de 16 anos de idade.
+<fim>
+<inicio>
+12. É uma das diretrizes da Lei Orgânica da Assistência Social – LOAS:
+A) a centralização e a municipalização, observando as normas do Conselho Regional de Assistência Social.
+B) a co-responsabilidade do Estado e da sociedade civil, a universalização dos direitos sociais e a seguridade social contributiva.
+C) o financiamento, o comando das ações e o gerenciamento centralizados.
+D) a descentralização político administrativa para os Estados, o Distrito Federal e os Municípios, e comando único das ações em cada esfera de governo.. (resposta correta) (grupo: assistencia social) (assunto: suas organizacao e gestao/acerto)
+<fim>
+<inicio>
 2. São considerados direitos sociais de acordo com o artigo 6º da Constituição do Brasil:
-A) a educação, a saúde, o trabalho, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância e a assistência aos desamparados. (resposta correta) (assunto: Constituição Federal art 6/acerto)
+A) a educação, a saúde, o trabalho, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância e a assistência aos desamparados. (resposta correta) (grupo: assistencia social) (assunto: constituição federal art 6/acerto)
 B) a segurança social, a proteção aos moradores de rua, a saúde, a educação e a assistência social.
 C) a proteção à maternidade e a infância, a saúde e a cultura.
 D) a segurança social, a proteção aos moradores de rua, a assistência social e a cultura.
@@ -8,14 +22,14 @@ D) a segurança social, a proteção aos moradores de rua, a assistência social
 <inicio>
 1. O artigo 3º da Constituição do Brasil não contempla como objetivo fundamental:
 A) a garantia do desenvolvimento nacional.
-B) a valorização social do trabalho e da livre iniciativa. (resposta correta) (assunto: objetivos da republica/erro)
+B) a valorização social do trabalho e da livre iniciativa. (resposta correta) (grupo: assistencia social) (assunto: objetivos da republica/erro)
 C) a construção de uma sociedade livre, justa e solidária.
 D) a erradicação da pobreza e das desigualdades sociais e regionais
 <fim>
 <inicio>
 QUESTÃO 29) As atribuições e competências dos profissionais de Serviço Social, sejam aquelas realizadas na saúde ou em outro espaço sócio-ocupacional, são orientadas e norteadas por direitos e deveres constantes no Código de Ética Profissional e na Lei de Regulamentação da Profissão, que devem ser observados e respeitados, tanto pelos profissionais quanto pelas instituições empregadoras.
 No que se refere aos direitos dos assistentes sociais, o artigo 2.º do Código de Ética Profissional do Assistente Social assegura, EXCETO:
-A) apoiar e/ou participar dos movimentos sociais e organizações populares vinculados à luta pela consolidação e ampliação da democracia e dos direitos de cidadania. (resposta correta) (assunto: etica do assistente social/erro)
+A) apoiar e/ou participar dos movimentos sociais e organizações populares vinculados à luta pela consolidação e ampliação da democracia e dos direitos de cidadania. (resposta correta) (grupo: assistencia social) (assunto: etica do assistente social/erro)
 B) desagravo público por ofensa que atinja a sua honra profissional. 
 C) pronunciamento em matéria de sua especialidade, sobretudo quando se tratar de assuntos de interesse da população.
 D) participação na elaboração e gerenciamento das políticas sociais, e na formulação e implementação de programas sociais.
@@ -27,7 +41,7 @@ casa/
 Pode-se inferir que, além do cunho humorístico, a tira critica
 A) a maneira como as crianças enxergam o 
 mundo.
-B) a nova maneira como as crianças estão sendo educadas no mundo atual. (resposta correta) (assunto: interpretacao de texto/acerto)
+B) a nova maneira como as crianças estão sendo educadas no mundo atual. (resposta correta) (grupo: portugues) (assunto: interpretacao de texto/acerto)
 C) o ócio infantil no mundo atual.
 D) as inquisições infantis.
 <fim>
@@ -40,7 +54,7 @@ T4&hl=pt-R&source=gbs_toc_r&cad=3#v=onepage&q&f=false
 Sobre o trecho, é CORRETO afirmar que se trata de:
 A) narração.
 B) injunção.
-C) descrição. (resposta correta) (assunto: estrutura de frases/acerto)
+C) descrição. (resposta correta) (grupo: portugues) (assunto: interpretacao de texto/acerto)
 D) interação.
 <fim>
 <inicio>
@@ -50,7 +64,7 @@ Considere a igualdade 5/12 + 7/18 + 3/8 = x/y, em que x/y é a fração que resu
 (B) 10.
 (C) 11.
 (D) 12.
-(E) 13. (resposta correta) (assunto: operacoes com fracoes/acerto)
+(E) 13. (resposta correta) (grupo: matematica) (assunto: operacoes com fracoes/acerto)
 <fim>
 <inicio>
 QUESTÃO 1) Mia Couto, escritor moçambicano, é autor de Um rio chamado tempo, uma casa chamada terra, cuja capa é possível visualizar na imagem abaixo. https://books.google.com.br/books?id=GXl4YZMFc0UC&pg=P
@@ -58,14 +72,14 @@ T4&hl=pt-R&source=gbs_toc_r&cad=3#v=onepage&q&f=false
 A figura de linguagem que caracteriza o título é
 A) hipérbole.
 B) metonímia.
-C) metáfora. (resposta correta) (assunto: significacao das palavras/acerto)
+C) metáfora. (resposta correta) (grupo: portugues) (assunto: significacao das palavras/acerto)
 D) inversão.
 <fim>
 <inicio>
 QUESTÃO 28) O Plano Municipal (ou do DF) de Assistência Social é uma ferramenta obrigatória de gestão da política de assistência social nas três esferas de governo. Sua construção e implementação está prevista na LOAS, PNAS (2004) e NOB/SUAS (2005). (Orientações técnicas Centro de Referência de Assistência Social- CRAS/ Ministério do Desenvolvimento Social e Combate à Fome- 1.ed.-2009. p.15.). São elementos constituintes desse Plano, EXCETO:
 A) realização de estudos e diagnósticos da realidade.
 B) estabelecimento de diretrizes e prioridade.
-C) determinação do número mínimo e máximo de participantes. (resposta correta) (assunto: SUAS organização e gestão/erro)
+C) determinação do número mínimo e máximo de participantes. (resposta correta) (grupo: assistencia social) (assunto: suas organizacao e gestao/erro)
 D) estabelecimento das ações de monitoramento e avaliação.
 <fim>
 <inicio>
@@ -73,14 +87,14 @@ QUESTÃO 27) A ___________ refere à centralidade ___________ como fator determi
 A) territorialização; do CRAS; contrarreferência, projetos sociais.
 B) matricialidade; sociofamiliar; territorialização; serviços socioassistenciais.
 C) matricialidade; da família; matricialidade; serviços socioassistenciais. 
-D) territorialização; do território; territorialização; serviços socioassistenciais. (resposta correta) (assunto: territorialização/erro)
+D) territorialização; do território; territorialização; serviços socioassistenciais. (resposta correta) (grupo: assistencia social) (assunto: suas organizacao e gestao/erro)
 <fim>
 <inicio>
 QUESTÃO 26) “O Centro de Estudos e Ação 
 Social de São Paulo (CEAS), considerado como manifestação original do Serviço Social no Brasil, surge em 1932 com o incentivo e sob controle da hierarquia. Aparece como condensação da necessidade sentida por setores da Ação Social e Ação Católica – especialmente a primeira – de tornar mais efetiva e dar maior rendimento às iniciativas e obras promovidas pela filantropia das classes dominantes paulistas sob patrocínio da Igreja e de dinamizar a mobilização do laicado (...). Até dezembro de 1932 o CEAS fundou 4 Centros operários onde suas propagandistas, por meio de aulas de tricô e trabalhos manuais, conferências, conselhos de higiene etc., procuraram interessar e atrair as operárias e entrar assim em contato com as classes trabalhadoras, estudar-lhes o ambiente e necessidades.” (IAMAMOTO. Marilda Vilela, Raul de Carvalho. Relações Sociais e Serviço Social no Brasil. 41 ed. Cortez, 2014. P 178-182)
 Esses “Centros operários” ofereciam vantagens e seriam ponto de partida para um desenvolvimento mais amplo para a manifestação do Serviço Social da época. Assinale a alternativa que NÃO se constitui como uma dessas vantagens.
 A) Centros oriundos de um sistema anárquico, 
-que procurava através da Igreja incentivar jovens a serem parte do mesmo sistema. (resposta correta) (assunto: historia do servico social/acerto)
+que procurava através da Igreja incentivar jovens a serem parte do mesmo sistema. (resposta correta) (grupo: assistencia social) (assunto: historia do servico social/acerto)
 B) Campos de observação e de prática para a 
 trabalhadora social, que aí completava e aplicava os seus estudos teóricos.
 C) Centros de educação familiar, onde se
@@ -93,13 +107,13 @@ Questão 12 – Um artigo que custava R$ 450,00 foi comprado por R$ 378,00. O de
 (A) 10%. 
 (B) 12%. 
 (C) 14%. 
-(D) 16%. (resposta correta) (assunto: porcentagem/acerto)
+(D) 16%. (resposta correta) (grupo: matematica) (assunto: porcentagem/acerto)
 (E) 18%.
 <fim>
 <inicio>
 Questão:
 Considere a igualdade 2/3 + 3/4 + 7/10 = x/60. A soma dos algarismos do número x é
-(A) 10. (resposta correta) (assunto: operacoes com fracoes/acerto)
+(A) 10. (resposta correta) (grupo: matematica) (assunto: operacoes com fracoes/acerto)
 (B) 11.
 (C) 12.
 (D) 13.
@@ -110,7 +124,7 @@ Questão:
 Considere a igualdade 1/4 + 5/6 + 3/10 = x/60. A soma dos algarismos do número x é
 (A) 9.
 (B) 10.
-(C) 11. (resposta correta) (assunto: operacoes com fracoes/acerto)
+(C) 11. (resposta correta) (grupo: matematica) (assunto: operacoes com fracoes/acerto)
 (D) 12.
 (E) 13.
 <fim>
@@ -120,7 +134,7 @@ Considere a igualdade 3/4 + 2/5 = x/60. A soma dos algarismos do número x é
 (A) 9.
 (B) 11.
 (C) 13.
-(D) 15. (Resposta correta) (assunto: operacoes com fracoes/acerto)
+(D) 15. (Resposta correta) (grupo: matematica) (assunto: operacoes com fracoes/acerto)
 (E) 17.
 <fim>
 <inicio>
@@ -130,14 +144,14 @@ Considere a igualdade 2/5 + 3/8=x/200. A soma dos algarismos do número x é
 (B) 8.
 (C) 9.
 (D) 10.
-(E) 11. (Resposta correta) (assunto: operacoes com fracoes/erro)
+(E) 11. (Resposta correta) (grupo: matematica) (assunto: operacoes com fracoes/erro)
 <fim>
 <inicio>
 Questão 04 – Um famoso ator de cinema declarou: “Eu tive uma grande vantagem que os meus filhos não tiveram. Eu nasci pobre.” 
 Deduz-se dessa frase que esse ator 
 (A) foi sempre muito infeliz. 
 (B) viveu na pobreza toda a vida. 
-(C) enriqueceu em sua profissão. (resposta correta) (assunto: interpretacao de texto/erro)
+(C) enriqueceu em sua profissão. (resposta correta) (grupo: portugues) (assunto: interpretacao de texto/erro)
 (D) não teve filhos. 
 (E) casou-se e melhorou de vida.
 <fim>
@@ -146,7 +160,7 @@ Questão 05 – Assinale a frase abaixo em que não se cometeu nenhum erro ortog
 (A) Meu filho ainda é adolecente. 
 (B) Nada todos os dias na picina. 
 (C) Xingou os adversários de facistas. 
-(D) Toda regra tem exceção. (resposta correta) (assunto: ortografia/acerto)
+(D) Toda regra tem exceção. (resposta correta) (grupo: portugues) (assunto: ortografia/acerto)
 (E) Ninguém nace feliz ou infeliz.
 <fim>
 <inicio>
@@ -156,7 +170,7 @@ Sobre a Tipificação Nacional de Serviços Socioassistenciais (Resolução CNAS
 (B) O Serviço de Convivência e Fortalecimento de Vínculos tem caráter complementar e preventivo ao trabalho social com famílias do PAIF, e pode ser executado no CRAS ou em unidades referenciadas a ele.
 (C) O Serviço de Proteção e Atendimento Especializado a Famílias e Indivíduos (PAEFI) é ofertado no CREAS e apoia famílias com um ou mais membros em situação de ameaça ou violação de direitos.
 (D) O Serviço de Acolhimento em República oferece proteção, apoio e moradia a grupos de pessoas maiores de 18 anos em situação de vulnerabilidade, como jovens egressos de serviços de acolhimento e adultos em processo de saída das ruas.
-(E) O Serviço de Acolhimento Institucional, na modalidade casa-lar, atende até 20 usuários por unidade e funciona em estrutura semelhante à de uma residência comum. (resposta correta) (assunto: servicos socioassistenciais/erro)
+(E) O Serviço de Acolhimento Institucional, na modalidade casa-lar, atende até 20 usuários por unidade e funciona em estrutura semelhante à de uma residência comum. (resposta correta) (grupo: assistencia social) (assunto: servicos socioassistenciais/erro)
 <fim>
 <inicio>
 Questão:
@@ -164,7 +178,7 @@ O sistema monetário de certo lugar é composto, exclusivamente, por notas de $3
 (A) $26.
 (B) $31.
 (C) $38.
-(D) $43. (resposta correta) (assunto: operacoes com numeros naturais/acerto)
+(D) $43. (resposta correta) (grupo: matematica) (assunto: operacoes com numeros naturais/acerto)
 (E) $45.
 <fim>
 <inicio>
@@ -172,13 +186,13 @@ Questão 03 – Um milionário famoso declarou certa vez: “Pinto os cabelos de
 (A) energia / consideração. 
 (B) beleza / atração física. 
 (C) riqueza / respeito. 
-(D) juventude / experiência. (resposta correta) (assunto: interpretacao de texto/acerto)
+(D) juventude / experiência. (resposta correta) (grupo: portugues) (assunto: interpretacao de texto/acerto)
 (E) pressa / vagarosidade.
 <fim>
 <inicio>
 Questão 02 – Um jogador de futebol, que jogava fora do país, declarou: “Neste país é que é bom. Aqui a gente recebe semanalmente, de 15 em 15 dias”. 
 Essa frase significa que, nesse país, 
-(A) os salários são pagos com atraso. (resposta correta) (assunto: interpretacao de texto/erro)
+(A) os salários são pagos com atraso. (resposta correta) (grupo: portugues) (assunto: interpretacao de texto/erro)
 (B) todos os jogadores recebem em dia. 
 (C) os pagamentos são feitos semanalmente. 
 (D) os salários nunca são pagos. 
@@ -188,7 +202,7 @@ Essa frase significa que, nesse país,
 Questão 01 – “Há sempre uma casca de banana perto do local de uma tragédia.” 
 Nessa frase, a casca de banana significa 
 (A) distração de alguém. 
-(B) perigo de acidente. (resposta correta) (assunto: interpretacao de texto/erro)
+(B) perigo de acidente. (resposta correta) (grupo: portugues) (assunto: interpretacao de texto/erro)
 (C) desprezo por normas de educação. 
 (D) falta de cuidado ao andar na rua. 
 (E) intenção de criar um problema.
@@ -199,7 +213,7 @@ A NOB/SUAS 2012 (Resolução CNAS nº 33/2012) estabelece princípios que organi
 Assinale a opção que apresenta uma situação em que um desses princípios não é violado.
 (A) Um CRAS cobra uma contribuição mensal simbólica das famílias para que seus filhos participem do serviço de convivência e fortalecimento de vínculos.
 (B) Uma entidade socioassistencial condiciona o atendimento à participação do usuário em atividades religiosas promovidas por ela.
-(C) Em um território onde a demanda pelo serviço de convivência é maior que o número de vagas, o município prioriza as famílias em maior situação de vulnerabilidade e risco social. (resposta correta) (assunto: principios da assistencia social/acerto)
+(C) Em um território onde a demanda pelo serviço de convivência é maior que o número de vagas, o município prioriza as famílias em maior situação de vulnerabilidade e risco social. (resposta correta) (grupo: assistencia social) (assunto: principios da assistencia social/acerto)
 (D) Um município oferta apenas benefícios eventuais isolados às famílias atendidas, sem articulá-los a serviços socioassistenciais nem a outras provisões do SUAS.
 (E) O CREAS acompanha uma família com adolescente em situação de violação de direitos, mas recusa-se a pactuar fluxos com as áreas de saúde e educação, por considerar que o caso é só da assistência social.
 <fim>
