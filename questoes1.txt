@@ -1,4 +1,77 @@
 <inicio>
+35. Pessoa jurídica de direito privado, constituída sob a forma da legislação brasileira, com parte do capital pertencente a entes públicos, na condição de detentores do controle, prestadora de serviço público, sujeita a regime licitatório para contratação das atividades meio, descreve uma 
+(A) sociedade de economia mista. (resposta correta) (grupo:administracao) (assunto: administracao direta e indireta/acerto)
+(B) autarquia. 
+(C) fundação. 
+(D) empresa pública. 
+(E) autarquia especial.
+<fim>
+<inicio>
+34. Os atos administrativos são dotados de atributos que lhes conferem distinções em relação aos atos praticados na esfera privada, daqueles podendo decorrer efeitos com maior alcance e projeção, como no caso da 
+(A) presunção de veracidade, em razão da qual presumem-se verdadeiras as alegações de fato e de direito, administrativas e judiciais, feitas pela Administração pública em todos os documentos e instrumentos por ela firmados. 
+(B) presunção de eficácia, em razão da qual todos os atos administrativos editados podem possuir eficácia estendida a terceiros, mediante requerimento administrativo. 
+(C) presunção de veracidade, pela qual se presumem verdadeiras as afirmações de fato feitas pela Administração pública, por exemplo, em documentos administrativos por ela firmados. (resposta correta) (grupo: administracao) (assunto: atributos dos atos administrativos/erro)
+(D) presunção de legitimidade, que atesta a legalidade da atuação da Administração pública, o que possibilita a extensão erga omnes de seus efeitos. 
+(E) autoexecutoriedade que permite a atuação da administração independentemente de previsão legal e de autorização do judiciário para coibir, por meios indiretos, situação que viole a legislação.
+<fim>
+<inicio>
+princípios expressos e implícitos da administração pública
+nao sei se existe dois tipos de principios expressos e implicitos
+imagino que o principio da administração publica é fazer trabalho que mexe com computador papeis e atendimento ao publico
+entao nao sei quais sao os principios mas esta relacionado a essas tarefas papeis computador e atendimento ao publico
+pra quem ta executando a funcao o que mais importa sao as atividades relacionadas a essas tarefas mesmo que exista principios que eu imagino ser regras que guiam a funcao especificamente
+acho que dificilmente existiria no dia a dia de um tecnico administrativo alguma atividade que nao esteja relacionado aos principios
+estudar esse assunto é mais uma forma de tornar o possivel tecnico ciente do que precisa fazer no local de trabalho porque quando o tecnico realmente esta executando a funcao existem regras sociais implicitas que vao guiar ele na direcao correta e desencentizar desvio de funcao" voce acha que esse tipo de resposta aborda em quanto percentualmente o tema principios da administracao publica. avaliando esse tipo de resposta, em quanto por cento voce declara que essa sabe entende o assunto principios da administracao publica. vamos supor que o real conteudo de principios da administracao publica esta na camada 1. essa resposta demonstra que a pessoa esta em qual camada para alcancar a camada 1?
+
+Considerando que a camada 1 representa o domínio efetivo do conteúdo, eu colocaria sua resposta na camada 4 de 5.
+Isso significa que você está antes da etapa de reconhecer e diferenciar os princípios. Você já percebeu que eles orientam a atuação profissional, mas ainda não sabe exatamente quais são nem como funcionam.
+Camada O que a pessoa consegue fazer?
+5 Reconhece que existem princípios que orientam a Administração Pública.
+4 Relaciona os princípios ao trabalho e às regras de conduta, mas não conhece seu conteúdo.
+3 Identifica alguns princípios e seus significados.
+2 Consegue relacionar cada princípio a situações concretas de trabalho.
+1 Domina os princípios, suas diferenças, aplicações e consequências jurídicas.
+O princípio da administração pública é fazer trabalho que mexe com computador, papéis e atendimento ao público."
+Essas são atividades administrativas. Os princípios não definem quais tarefas o funcionário executa, mas como a Administração Pública deve agir ao executar suas funções.
+A Constituição Federal, no artigo 37, apresenta cinco princípios expressos, conhecidos pela sigla LIMPE:
+LIMPE
+L Legalidade
+A Administração deve agir conforme a lei.
+I Impessoalidade
+Não deve favorecer ou prejudicar pessoas por interesses particulares.
+M Moralidade
+Deve respeitar padrões éticos de atuação administrativa.
+P Publicidade
+Deve dar transparência aos atos administrativos, respeitadas as exceções legais.
+E Eficiência
+Deve buscar bons resultados com qualidade e uso adequado dos recursos.
+Já os princípios implícitos são aqueles que não estão expressamente enumerados nesse trecho do artigo 37, mas são reconhecidos pelo ordenamento jurídico e pela doutrina.
+Alguns exemplos:
+Razoabilidade.
+Proporcionalidade.
+Autotutela.
+Segurança jurídica.
+Motivação.
+Continuidade do serviço público.
+<fim>
+<inicio>
+17. Analise as afirmativas a seguir, verifique se estão certas ou erradas e assinale a alternativa que indica a ordem CORRETA. 
+1 - Aos idosos, a partir de 65 anos, que não possuam meios para prover sua subsistência, nem de tê-la provida por sua família, é assegurado o benefício mensal de um salário mínimo, nos termos da LOAS.
+2 - Para efeitos do disposto no caput do artigo 20 da LOAS sobre a concessão do BPC, família deverá ser composta pelo requerente, o cônjuge ou companheiro, os pais e, na ausência de um deles, a madrasta ou o padrasto, os irmãos solteiros, os filhos e enteados solteiros e os menores tutelados, desde que vivam sob o mesmo teto.
+3 - Nos programas habitacionais, públicos ou subsidiados com recursos públicos, os idosos não gozam de prioridade na aquisição de imóvel para moradia própria.
+A) Certa – errada – certa.
+B) Errada – certa – certa.
+C) Errada – errada – certa.
+D) Certa – certa – errada. (resposta correta) (grupo: assistencia social) (assunto: beneficios e programas bpc/acerto)
+<fim>
+<inicio>
+11. É correto afirmar que:
+A) a assistência social constitui-se na atualidade no conjunto de práticas que o Estado desenvolve de forma direta ou indireta junto às classes subalternizadas, com sentido aparentemente compensatório de exclusão.
+B) de acordo com a LOAS, a pobreza é a única e fundamental condição para que crianças e adolescentes se transformem em grupo vulnerável aos abusos e outros tipos de violências.
+C) com a descentralização da política de assistência social, busca-se aumentar a eficiência e a eficácia do gasto social, aproximando problemas e gestão, favorecendo assim a integração ao nível local dos recursos públicos e não governamentais para o financiamento das atividades sociais. (resposta correta) (grupo: assistencia social) (assunto: suas organizacao e gestao/acerto)
+D) de acordo com a LOAS, constituem-se campos de atuação da assistência social a normatização dos direitos garantidos aos desempregados, a implementação dos serviços de recuperação e reabilitação de pessoas em situação prisional e a normatização do acesso aos serviços de órteses e próteses.
+<fim>
+<inicio>
 13. O artigo 143 do ECA estabelece que é vedada a divulgação de atos judiciais, policiais e administrativos que digam respeito:
 A) a crianças e adolescentes a respeito de atos de qualquer natureza.
 B) a crianças e adolescentes a que se atribua autoria de ato infracional. (resposta correta) (grupo: assistencia social) (assunto: direitos de criancas e adolescentes/acerto)
