@@ -1,4 +1,33 @@
 <inicio>
+os princípios da administracao se resumem em 5. os que eu lembro agora é impessoalidade e eficiencia. eles servem para nortear o trabalhador publico, entao fica claro o que ele deve fazer ou nao fazer. eu so lembro do nome de 2 mas sao cinco e para lembrar existe uma sigla, limpe. impessoalidade é sobre tratar o publico igualmente sem dar preferencia a alguem que tenha vinculo com o servifor publico e eficiencia é sobre buscar as alternativas mais simples e organizadas para realizacao de tarefas no local de trabalho pelo agente publico. esses sao os principios expressos, estao escritos, existem os principioa implicitos que nao estao escritos e tem a mesma funcao que os expressos
+
+
+Uma recomendação: durante a conferência, marque três categorias:
+Correto: você já sabia.
+Incompleto: sabia parcialmente.
+Incorreto: tinha uma compreensão equivocada.
+Essa separação é muito útil porque nem toda lacuna exige o mesmo esforço.
+
+
+(grupo: administracao) (assunto: principios da administracao/erro)
+<fim>
+<inicio>
+37. Os poderes da Administração pública lhe foram atribuídos para possibilitar o exercício de suas funções, que sempre devem ser norteadas em benefício da coletividade. Conferem, portanto, prerrogativas à Administração pública, que não são ilimitadas. É exemplo disso 
+(A) o poder normativo conferido à Administração, por meio da edição de decreto autônomo, que somente pode ter lugar sempre que houver lacunas ou ausência de lei. 
+(B) o poder hierárquico, que atribui dever de subordinação dos servidores aos seus superiores, cabendo a estes a apuração de infrações e aplicação de penalidades disciplinares.
+(C) o exercício do poder disciplinar, que se estende aos particulares e empresas contratados pelo poder público para prestação de serviços em repartições públicas. 
+(D) o exercício do poder de polícia, que pode limitar os direitos individuais com algum grau de discricionariedade, mas sempre deve ter previsão legal. (resposta correta) (grupo: administracao) (assunto: poderes administrativos/erro)
+(E) o exercício do poder normativo-disciplinar, que se exterioriza na edição de normas de conduta disciplinar, com elenco de infrações e sanções.
+<fim>
+<inicio>
+36. O ingresso no serviço público, é sabido, depende da realização de concurso público de provas e títulos, como forma de expressão do princípio da isonomia. Dentre as formas de provimento de cargo público, a 
+(A) readaptação é a determinação judicial da investidura do servidor afastado por invalidez, em razão da cessação das condições que o incapacitavam. 
+(B) reversão garante ao servidor que sofreu limitações físicas a classificação em outro cargo cujas funções sejam compatíveis com sua capacidade. 
+(C) reintegração é a reinvestidura do servidor no cargo que ocupava anteriormente, por decisão judicial ou administrativa, sendo-lhe assegurada o ressarcimento de todas as vantagens cabíveis. (resposta correta) (grupo: administracao) (assunto: agentes publicos/erro)
+(D) recondução é a classificação do servidor em outra unidade integrante do mesmo órgão, a pedido ou por decisão administrativa, na forma da lei. 
+(E) readaptação é a classificação do servidor em outra unidade integrante do mesmo órgão, para garantir a adaptação de suas condições físicas e psicológicas ao novo cargo. 
+<fim>
+<inicio>
 35. Pessoa jurídica de direito privado, constituída sob a forma da legislação brasileira, com parte do capital pertencente a entes públicos, na condição de detentores do controle, prestadora de serviço público, sujeita a regime licitatório para contratação das atividades meio, descreve uma 
 (A) sociedade de economia mista. (resposta correta) (grupo:administracao) (assunto: administracao direta e indireta/acerto)
 (B) autarquia. 
