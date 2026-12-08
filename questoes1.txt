@@ -1,4 +1,43 @@
 <inicio>
+Conceito de pesquisa censitária.
+Universo investigado.
+Finalidade do censo.
+Importância das informações.
+Definições de agropecuário, florestal e aquícola.
+Conceito de estabelecimento agropecuário.
+Eu acrescentaria apenas a diferença entre censo e amostragem e reforçaria o conceito de estabelecimento agropecuário.
+
+eu nao sei o que é conceito. talvez seja sinonimo de assunto. quando alguem diz conceito de algo eu automaticamente lembro de explicacao de algo
+para explicar o conceito de pesquisa censitaria vamos lembrar do fato de que uma pesquisa censitaria so é censitaria quando envolve todo um unniverso, ou seja, sem excluir uma parte dos participantes por qualquer motivo, deve incluir tudo que tem relacao com o alvo da pesquisa. é uma atividade que so pode ser realizada pelo governo, no caso, o ibge
+a finalidade do censo é sempre coletar dados para investir em programas sociais. as informacoes sao importantes porque sem ela é impossivel traçar um plano estratefico pelo governo para garantir algum tipo de melhoria a populacao. estabelecimento agropecuaria nao sao fazendas grandes, tambem engloba fazendas pequenas e ate mesmo cultivo em area urbana que provem a subsistencia ou funciona como uma empresa
+
+Correto: você já sabia. acerto
+Incompleto: sabia parcialmente. erro (resposta correta)
+Incorreto: tinha uma compreensão equivocada. erro
+
+(grupo: conhecimentos tecnicos do censo agropecuario) (assunto: conceitos do censo agropecuario/erro)
+<fim>
+<inicio>
+3. A frase redigida com clareza e correção é: (A) Conhecido como Chico Miguel, Francisco Miguel de Moura, nasceu no sertão do Piauí, aonde fez seus estudos primários, chegando à cursar contabilidade, e posteriormente estudou Letras pela Universidade Federal do Piauí. 
+(B) Hoje, Francisco Miguel de Moura concentra-se exclusivamente em ler e escrever, mas já foi radialista e professor de língua e literatura: atividades as quais não mais se dedica, embora continuem a influenciá-lo. 
+(C) Francisco Miguel de Moura integra a Academia Piauiense de Letras e tem sido considerado o maior poeta piauiense vivo, destacando-se por uma escrita precisa, cujo ritmo é construído com exímio rigor. (resposta correta) (grupo: portugues) (assunto: regencia nominal e verbal/acerto)
+(D) Além de poeta, Francisco Miguel de Moura também escreve prosa, tendo publicados títulos de contos e crônicas e contribuído com artigos para diversos jornais brasileiros, tratando-se de temas variados. 
+(E) A obra de Francisco Miguel de Moura, já foi traduzida em diversos idiomas, dos quais vale destacar Estados Unidos, França, Cuba e Portugal, apesar de no Brasil ainda se mantiver pouco conhecida.
+<fim>
+<inicio>
+2. Considere o Poema III, abaixo. 
+ Não percamos nossa fé 
+ Por qualquer coisa que venha, 
+ A virtude não dá ré, 
+ Quando o fogo acende a lenha. 
+ Para explicitar a relação de sentido estabelecida entre os dois primeiros versos e os dois últimos, o vocábulo que deverá introduzir o terceiro verso é 
+(A) Porquanto. (resposta correta) (grupo: portugues) (assunto: interpretacao de texto/erro)
+(B) Conquanto. 
+(C) Portanto. 
+(D) Contudo. 
+(E) Senão.
+<fim>
+<inicio>
 1. Considere os poemas abaixo. 
  Poema I
  Minhas mãos são vagarosas,
@@ -65,7 +104,7 @@ Essa separação é muito útil porque nem toda lacuna exige o mesmo esforço.
 34. Os atos administrativos são dotados de atributos que lhes conferem distinções em relação aos atos praticados na esfera privada, daqueles podendo decorrer efeitos com maior alcance e projeção, como no caso da 
 (A) presunção de veracidade, em razão da qual presumem-se verdadeiras as alegações de fato e de direito, administrativas e judiciais, feitas pela Administração pública em todos os documentos e instrumentos por ela firmados. 
 (B) presunção de eficácia, em razão da qual todos os atos administrativos editados podem possuir eficácia estendida a terceiros, mediante requerimento administrativo. 
-(C) presunção de veracidade, pela qual se presumem verdadeiras as afirmações de fato feitas pela Administração pública, por exemplo, em documentos administrativos por ela firmados. (resposta correta) (grupo: administracao) (assunto: atributos dos atos administrativos/erro)
+(C) presunção de veracidade, pela qual se presumem verdadeiras as afirmações de fato feitas pela Administração pública, por exemplo, em documentos administrativos por ela firmados. (resposta correta) (grupo: administracao) (assunto: atos administrativos/erro)
 (D) presunção de legitimidade, que atesta a legalidade da atuação da Administração pública, o que possibilita a extensão erga omnes de seus efeitos. 
 (E) autoexecutoriedade que permite a atuação da administração independentemente de previsão legal e de autorização do judiciário para coibir, por meios indiretos, situação que viole a legislação.
 <fim>
@@ -192,7 +231,7 @@ Considere a igualdade 5/12 + 7/18 + 3/8 = x/y, em que x/y é a fração que resu
 (B) 10.
 (C) 11.
 (D) 12.
-(E) 13. (resposta correta) (grupo: matematica) (assunto: operacoes com fracoes/acerto)
+(E) 13. (resposta correta) (grupo: matematica) (assunto: numeros inteiros e racionais/acerto)
 <fim>
 <inicio>
 QUESTÃO 1) Mia Couto, escritor moçambicano, é autor de Um rio chamado tempo, uma casa chamada terra, cuja capa é possível visualizar na imagem abaixo. https://books.google.com.br/books?id=GXl4YZMFc0UC&pg=P
@@ -241,7 +280,7 @@ Questão 12 – Um artigo que custava R$ 450,00 foi comprado por R$ 378,00. O de
 <inicio>
 Questão:
 Considere a igualdade 2/3 + 3/4 + 7/10 = x/60. A soma dos algarismos do número x é
-(A) 10. (resposta correta) (grupo: matematica) (assunto: operacoes com fracoes/acerto)
+(A) 10. (resposta correta) (grupo: matematica) (assunto: numeros inteiros e racionais/acerto)
 (B) 11.
 (C) 12.
 (D) 13.
@@ -252,7 +291,7 @@ Questão:
 Considere a igualdade 1/4 + 5/6 + 3/10 = x/60. A soma dos algarismos do número x é
 (A) 9.
 (B) 10.
-(C) 11. (resposta correta) (grupo: matematica) (assunto: operacoes com fracoes/acerto)
+(C) 11. (resposta correta) (grupo: matematica) (assunto: numeros inteiros e racionais/acerto)
 (D) 12.
 (E) 13.
 <fim>
@@ -262,7 +301,7 @@ Considere a igualdade 3/4 + 2/5 = x/60. A soma dos algarismos do número x é
 (A) 9.
 (B) 11.
 (C) 13.
-(D) 15. (Resposta correta) (grupo: matematica) (assunto: operacoes com fracoes/acerto)
+(D) 15. (Resposta correta) (grupo: matematica) (assunto: numeros inteiros e racionais/acerto)
 (E) 17.
 <fim>
 <inicio>
@@ -272,7 +311,7 @@ Considere a igualdade 2/5 + 3/8=x/200. A soma dos algarismos do número x é
 (B) 8.
 (C) 9.
 (D) 10.
-(E) 11. (Resposta correta) (grupo: matematica) (assunto: operacoes com fracoes/erro)
+(E) 11. (Resposta correta) (grupo: matematica) (assunto: numeros inteiros e racionais/erro)
 <fim>
 <inicio>
 Questão 04 – Um famoso ator de cinema declarou: “Eu tive uma grande vantagem que os meus filhos não tiveram. Eu nasci pobre.” 
@@ -306,7 +345,7 @@ O sistema monetário de certo lugar é composto, exclusivamente, por notas de $3
 (A) $26.
 (B) $31.
 (C) $38.
-(D) $43. (resposta correta) (grupo: matematica) (assunto: operacoes com numeros naturais/acerto)
+(D) $43. (resposta correta) (grupo: matematica) (assunto: numeros naturais/acerto)
 (E) $45.
 <fim>
 <inicio>
