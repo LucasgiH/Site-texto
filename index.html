@@ -125,18 +125,23 @@
       <a href="261205.html" class="responsive-link">sequencia questoes 1/1 verde 261205</a>
       <a href="261206.html" class="responsive-link">sequencia questoes 1/2 amarelo 261206</a>
       <a href="261207.html" class="responsive-link">memoria livre questoes 261207</a>
+      <a href="261208.html" class="responsive-link">sequencia questoes 1/1 verde 261208</a>
+      <a href="moto261208.html" class="responsive-link">moto 261208</a>
+      <a href="261209.html" class="responsive-link">memoria livre questoes 261209</a>
+      <a href="261210.html" class="responsive-link">sequencia questoes 1/2 amarelo 261210</a>
+      <a href="261211.html" class="responsive-link">sequencia questoes 3/3 verde 261211</a>
     </div>
   </div>
 
   <script>
-    const ITENS_POR_SECAO = 15;
+    const ITENS_POR_SECAO = 30;
     const listaLinks = document.getElementById('listaLinks');
     const barraSecoes = document.getElementById('barraSecoes');
     const itens = Array.from(listaLinks.querySelectorAll('.responsive-link'));
 
     const totalSecoes = Math.max(1, Math.ceil(itens.length / ITENS_POR_SECAO));
 
-    function mostrarSecao(numeroSecao) {
+    function mostrarSecao(numeroSecao = 1) {
       const inicio = (numeroSecao - 1) * ITENS_POR_SECAO;
       const fim = inicio + ITENS_POR_SECAO;
 

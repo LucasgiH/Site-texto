@@ -1,4 +1,113 @@
 <inicio>
+A  respeito da Administração Pública Direta e  Indireta, analise as  afirmativas a seguir.   I  Entre  um  Estado-membro  e  uma  autarquia  a  ele  vinculada  existe hierarquia. 
+II  Entre  um  Estado-membro  e  uma  empresa  pública  a  ele  vinculada existe tutela. 
+III  Entre  um  Estado-membro  e  uma  sociedade  de  economia  mista a ele vinculada existe controle.
+Assinale:
+Alternativas
+A se somente a afirmativa I estiver correta.
+B se todas as afirmativas estiverem corretas.
+C se somente a afirmativa III estiver correta.
+D se somente as afirmativas I e III estiverem corretas.
+E se somente as afirmativas II e III estiverem corretas. (resposta correta) (grupo: administracao) (assunto: entidades da administracao indireta/acerto)
+<fim>
+<inicio>
+De acordo com os conceitos de Administração Direta e Indireta, relacione as colunas e assinale a alternativa com a sequência correta.
+1. Descentralização política.
+2. Desconcentração.
+3. Descentralização funcional.
+4. Administração direta.
+( ) Ocorre quando o Poder Público cria uma pessoa jurídica, de direito público ou privado, e lhe atribui a titularidade e a execução de determinado serviço público.
+( ) Verifica-se quando o ente exerce competências próprias, decorrentes diretamente da Constituição, como ocorre com os Estados, o Distrito Federal e os Municípios.
+( ) Consiste na distribuição interna de competências no âmbito da mesma pessoa jurídica, com a criação de órgãos desprovidos de personalidade jurídica própria.
+( ) Corresponde ao conjunto de órgãos que integram as pessoas políticas do Estado e que atuam sem personalidade jurídica própria, subordinados hierarquicamente aos respectivos Poderes.
+A 3 – 1 – 2 – 4. (resposta correta) (grupo: administracao) (assunto: organizacao administrativa/acerto)
+B 1 – 3 – 4 – 2. 
+C 3 – 2 – 1 – 4.
+D 4 – 1 – 2 – 3. 
+<fim>
+<inicio>
+A respeito da Administração Pública Direta e Indireta, assinale a alternativa correta.
+A Administração Indireta é o conjunto de órgãos que integram as pessoas federativas, aos quais foi atribuída a competência para o exercício, de forma centralizada, das atividades administrativas do Estado 
+B A centralização é inerente à Administração Indireta do Estado e dela indissociável
+C Administração Direta do Estado é o conjunto de pessoas administrativas que têm o objetivo de desempenhar as atividades administrativas de forma descentralizada 
+D A Administração Direta na esfera municipal é composta da Prefeitura, de eventuais órgãos de assessoria ao Prefeito e de Secretarias Municipais, com seus órgãos internos (resposta correta) (grupo: administracao) (assunto: administracao direta e indireta/acerto)
+<fim>
+<inicio>
+Sobre a classificação e as espécies de atos administrativos, assinale a alternativa correta.
+A As espécies de atos administrativos estão expressamente definidas em lei, constando de rol taxativo.
+B Levando em consideração os destinatários, os atos individuais podem ser subdivididos em atos singulares ou atos múltiplos. (resposta correta) (grupo: administracao) (assunto: classificação e especies dos atos/acerto)
+C Os chamados regulamentos executivos não podem ser editados pelo Poder Judiciário, ainda que esteja no exercício de função administrativa.
+D Atualmente, os atos de império se confundem com os atos de gestão, porém diferem dos atos de expediente.
+<fim>
+<inicio>
+As autarquias, empresas públicas e sociedades de economia mista são entidades estatais. É correto afirmar quanto a referidas instituições que as 
+A autarquias e empresas públicas integram a Administração pública direta, enquanto que as sociedades de economia mista, por possuírem personalidade de direito privado, integram a Administração pública indireta.
+B empresas públicas detêm personalidade de direito público e integram a Administração pública indireta, as autarquias, da mesma forma, detêm personalidade jurídica de direito público, mas integram a Administração pública direta.
+C autarquias detêm personalidade jurídica de direito público, enquanto as empresas públicas e sociedades de economia mista detêm personalidade jurídica de direito privado, integrando, todas elas, a denominada Administração pública indireta. (resposta correta) (grupo: administracao) (assunto: entidades da administracao indireta/erro)
+D sociedades de economia mista prestadoras de serviço público integram a Administração pública direta, enquanto as exploradoras de atividade econômica integram a Administração pública indireta.
+E autarquias, empresas públicas e sociedade de economia mista detêm personalidade jurídica de direito privado, razão pela qual integram a denominada Administração pública indireta.
+<fim>
+<inicio>
+memoria livre 261209
+
+desconcentracao é quando uma esfera de governo municipio estado uniao divide seus servicos em entidades da propria esfera de governo. ou seja, quando um municipio por exemplo divide suas atividades em secretarias e elas sao subordinadas ao municipio.
+concentracao eu nao sei exatamente como funciona mas levando em consideracao o que eu sei sobre desconcentração, concentracao é quando o municipio nao faz divisao entre setores e procura por si proprio executar aquela atividade. imagino que sao trabalhos de facil execucao, diferente de organizar uma escola. talvez criar um evento ou arrecadar doacoes.
+
+Correto: você já sabia. 
+Incompleto: sabia parcialmente. (resposta correta)
+Incorreto: tinha uma compreensão equivocada.
+
+(grupo: administracao) (assunto: concentração e desconcentração/erro)
+<fim>
+<inicio>
+memoria livre 261209
+
+eu sei sobre descentralizacao e centralizacao um pouco porque estudei isso no conteudo de assistencia social. nao sei se se trata do mesmo conceito mas descentralizacao se nao me engano era quando as esferas de governo por exemplo uniao estado municipio tinham autonomia para decidir o que fazer mas dependiam de outras esferas para saber exatamente como colocar em pratica a acao, entao chamavamos isso de poder descentralizado. e centralizacao era o oposto, as partes menores como municipios dependiam da esfera principal, geralmente o estado, para decidir o que fazer.
+
+Correto: você já sabia. 
+Incompleto: sabia parcialmente. (resposta correta)
+Incorreto: tinha uma compreensão equivocada.
+
+(grupo: administracao) (assunto: centralização e descentralização/erro)
+<fim>
+<inicio>
+preservacao moto 261208
+
+[x] tirei a moto do cavalete e movimentei ate o portao
+[x] lavei a moto
+[x] girei a chave luz neutro acendeu fraco 
+[x] enchi pneu frente ate psi 30 tras ate psi 32
+[x] liguei auxiliador de partida na bateria e girei a chave da moto luz neutro acendeu forte pisei no pedal nao ligou a moto. tirei o auxiliador de partida da bateria da moto
+[x] girei a chave neutro acendeu forte 
+[x] voltei a moto para o lugar e deixei no cavalete
+
+
+Próxima tarefa: inspeção visual dos pneus
+O que fazer:
+Observe os dois pneus por toda a volta, movimentando a moto um pouco, se necessário.
+Procure rachaduras na borracha, principalmente nas laterais.
+Veja se existem partes deformadas, bolhas, cortes ou objetos presos.
+Observe se o desgaste está muito acentuado ou irregular.
+Não retire objetos nem tente reparar nada nesta etapa. Apenas observe.
+
+Por que escolhi essa tarefa? Porque os pneus são itens importantes de segurança, e você já mexeu neles hoje. Antes de avançar para tarefas envolvendo bateria, motor ou transmissão, é melhor conhecer o estado deles.
+Uma observação: os 30 PSI na dianteira e 32 PSI na traseira ainda precisam ser comparados com a pressão indicada no manual ou na etiqueta da sua moto. Não vou assumir que esses valores são os corretos sem confirmar o modelo.
+<fim>
+<inicio>
+8. Considere as seguintes afirmativas, acerca do uso dos sinais de pontuação. 
+I. Em Van Gogh teve um psiquiatra que, adepto da segunda hipótese, pensou em “curá-lo” da pintura (2o parágrafo), as aspas têm a dupla função de demarcar uma citação e insinuar ironia. 
+II. Em Mas os escritores, não: eles preferem sangrar mãos e pés, e bordejar o abismo, a sucumbir (5o parágrafo), as vírgulas estão empregadas em desacordo com a norma-padrão da língua. 
+III. Em A resposta não é fácil: eles ocupam ao mesmo tempo os dois lugares: vestem o jaleco da saúde, mas também os grilhões da ignorância (6o parágrafo), os dois-pontos que seguem imediatamente o termo sublinhado podem ser substituídos, preservando-se as relações de sentido do texto original, por vírgula seguida de pois. 
+ Está correto o que consta em 
+(A) I e III, apenas. (resposta correta) (grupo: portugues) (assunto: pontuacao e estrutura/acerto)
+(B) II, apenas. 
+(C) I, apenas. 
+(D) II e III, apenas. 
+(E) I, II e III.
+
+Analisar a estrutura das vírgulas: identificar qual elemento está sendo isolado e qual função ele exerce na frase.
+<fim>
+<inicio>
 Conceito de pesquisa censitária.
 Universo investigado.
 Finalidade do censo.
@@ -94,7 +203,7 @@ Essa separação é muito útil porque nem toda lacuna exige o mesmo esforço.
 <fim>
 <inicio>
 35. Pessoa jurídica de direito privado, constituída sob a forma da legislação brasileira, com parte do capital pertencente a entes públicos, na condição de detentores do controle, prestadora de serviço público, sujeita a regime licitatório para contratação das atividades meio, descreve uma 
-(A) sociedade de economia mista. (resposta correta) (grupo:administracao) (assunto: administracao direta e indireta/acerto)
+(A) sociedade de economia mista. (resposta correta) (grupo:administracao) (assunto: entidades da administracao indireta/acerto)
 (B) autarquia. 
 (C) fundação. 
 (D) empresa pública. 
@@ -104,7 +213,7 @@ Essa separação é muito útil porque nem toda lacuna exige o mesmo esforço.
 34. Os atos administrativos são dotados de atributos que lhes conferem distinções em relação aos atos praticados na esfera privada, daqueles podendo decorrer efeitos com maior alcance e projeção, como no caso da 
 (A) presunção de veracidade, em razão da qual presumem-se verdadeiras as alegações de fato e de direito, administrativas e judiciais, feitas pela Administração pública em todos os documentos e instrumentos por ela firmados. 
 (B) presunção de eficácia, em razão da qual todos os atos administrativos editados podem possuir eficácia estendida a terceiros, mediante requerimento administrativo. 
-(C) presunção de veracidade, pela qual se presumem verdadeiras as afirmações de fato feitas pela Administração pública, por exemplo, em documentos administrativos por ela firmados. (resposta correta) (grupo: administracao) (assunto: atos administrativos/erro)
+(C) presunção de veracidade, pela qual se presumem verdadeiras as afirmações de fato feitas pela Administração pública, por exemplo, em documentos administrativos por ela firmados. (resposta correta) (grupo: administracao) (assunto: atos administrativos elementos/erro)
 (D) presunção de legitimidade, que atesta a legalidade da atuação da Administração pública, o que possibilita a extensão erga omnes de seus efeitos. 
 (E) autoexecutoriedade que permite a atuação da administração independentemente de previsão legal e de autorização do judiciário para coibir, por meios indiretos, situação que viole a legislação.
 <fim>
